@@ -9,7 +9,7 @@ PROJECT = {
     "title": TITLE,
     "direction": DIRECTION,
     "method": "Huber 回归与分组留出对比",
-    "entities": "井道测量、批次试算、采购备料单",
+    "entities": "井道测量、批次试算、采购备料单、整车分配、提货单",
     "dataset_name": "yangyang-guide-shims-demo",
 }
 MATERIAL_CODE = "GRS-STD"

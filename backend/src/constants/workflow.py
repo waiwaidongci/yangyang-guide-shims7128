@@ -17,3 +17,15 @@ class RunStatus(StrEnum):
 class Decision(StrEnum):
     APPROVED = 'approved'
     REJECTED = 'rejected'
+
+
+class PlanStatus(StrEnum):
+    DRAFT = 'draft'
+    SIGNED = 'signed'
+    SUPERSEDED = 'superseded'
+
+
+class OrderStatus(StrEnum):
+    ACTIVE = 'active'
+    DONE = 'done'
+    VOID = 'void'
